@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="icon" href="./assets/img/logo.svg">
+<title>Sportsnet - Canada's Leading Sports Network</title>
+<meta name="description" content="Sportsnet is Canada's leading sports network, with extensive coverage of NHL, MLB, NBA, and all your favorite teams and leagues.">
+<meta property="og:title" content="Sportsnet - Canada's Leading Sports Network">
+<meta property="og:description" content="Get live scores, breaking news, and in-depth analysis for the NHL, MLB, and NBA.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="./assets/img/logo.svg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Sportsnet — Canada's Sports Leader">
+<meta name="twitter:description" content="Your home for all things NHL, MLB, and NBA.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+<nav class="nav">
+  <div class="container nav-inner">
+    <a class="logo" href="index.html" aria-label="Home"><img src="assets/img/logo.svg" alt="Sportsnet icon"><span>Sportsnet</span></a>
+    <div class="menu" data-nav-menu>
+      <a href="index.html" style='opacity:1;font-weight:800'>Home</a>
+      <a href="game.html" >Live Scores</a>
+      <a href="leaderboard.html" >Standings</a>
+      <a href="about.html" >About</a>
+      <a href="blog.html" >Blog</a>
+      <a href="faq.html" >FAQ</a>
+      <a href="privacy.html" >Privacy</a>
+      <a href="terms.html" >Terms</a>
+     </div>
+    <div class="right"><a class="btn ghost" data-nav-toggle>Menu</a><a class="btn" href="game.html">Watch Live</a></div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container grid">
+    <div>
+      <div class="badge">Live • In-Depth • Unrivaled</div>
+      <h1>Your Front Row to Every Game That Matters</h1>
+      <p>From coast to coast, Sportsnet brings you closer to the action with live coverage, expert analysis, and the stories behind Canada's most passionate sports moments.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <a class="btn" href="game.html">Watch Live Now</a>
+        <a class="btn ghost" href="blog.html">Expert Analysis</a>
+      </div>
+      <div class="kudos">
+        <span class="pill">🏒 NHL Action</span>
+        <span class="pill">⚾ MLB Coverage</span>
+        <span class="pill">🏀 NBA Highlights</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="grid-2">
+        <div class="card">
+          <div class="stat"><div class="n">24/7</div><div class="t">Live Coverage</div></div>
+        </div>
+        <div class="card">
+          <div class="stat"><div class="n">30+</div><div class="t">Leagues & Teams</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="section container">
+  <h2>Featured Coverage</h2>
+  <div class="showcase">
+    <div class="tile">
+      <img src="assets/img/blob.svg" alt="" style="width:100%;height:100%;opacity:.6;object-fit:cover">
+      <div class="cap">Player Statistics</div>
+    </div>
+    <div class="tile">
+      <img src="assets/img/blob.svg" alt="" style="width:100%;height:100%;opacity:.6;object-fit:cover">
+      <div class="cap">Playoff Brackets</div>
+    </div>
+    <div class="tile">
+      <img src="assets/img/blob.svg" alt="" style="width:100%;height:100%;opacity:.6;object-fit:cover">
+      <div class="cap">Fantasy Integration</div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section container">
+  <div class="card">
+    <h2>Let's Connect</h2>
+    <p>Have feedback, a news tip, or a question about our coverage? We'd love to hear from you.</p>
+    <form id="contact-form" style="max-width:720px;margin:18px auto 0;text-align:left">
+      <div class="form-row">
+        <div>
+          <label>Name</label>
+          <input name="name" required placeholder="Sports Fan">
+        </div>
+        <div>
+          <label>Email</label>
+          <input name="email" required type="email" placeholder="you@email.com">
+        </div>
+      </div>
+      <div style="height:12px"></div>
+      <div>
+        <label>Message</label>
+        <textarea name="message" rows="4" placeholder="Your message..."></textarea>
+      </div>
+      <div style="height:18px"></div>
+      <button class="btn" type="submit">Send</button>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container" style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
+    <div>© 2025 Sportsnet. All rights reserved.</div><div style="display:flex;gap:12px;align-items:center"><span class="badge">Canada's #1 Sports Network</span></div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script></body></html>
